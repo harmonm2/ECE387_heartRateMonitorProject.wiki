@@ -1,6 +1,6 @@
 
 
-Watch a demo of our project [![Watch the video](https://i.ytimg.com/vi/Z0X2FyRl-9s/maxresdefault.jpg)](https://www.youtube.com/watch?v=tTuk3QYEqwM).
+### Watch a demo of our project: [![Watch the video](https://i.ytimg.com/vi/Z0X2FyRl-9s/maxresdefault.jpg)](https://www.youtube.com/watch?v=tTuk3QYEqwM).
 
 # Pulse Sensor Application to Sense Heart Rate, Heart Attack, and Change Treadmill Pace to Meet a Selected Activity Mode
 Morgan Harmon and Ruoyu Xu
