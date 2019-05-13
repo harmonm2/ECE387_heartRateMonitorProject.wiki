@@ -7,11 +7,12 @@ Morgan Harmon and Ruoyu Xu
 2019
 
 ###### Aims
-
+<p>
 Our aims for this project were to:
  - Create a wearable device that tracks heart rate.
  - Use an acquired heart rate to change the motor of a treadmill to stay in one of five defined fitness levels. 
  - Determine if a heart attack is occurring and contact authorities to help.
+<\p>
 
 ###### Abstract
 
