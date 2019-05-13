@@ -43,7 +43,7 @@ Our aims for this project were to:
 
 ###### Abstract
 
-    Our project involves having a heart rate monitor controlled by a basic servo motor to determine a fitness activity mode. The basic servo motor is used to prototype the treadmill motor. The five defined activity modes are Moderate Activity, Weight Control, Aerobic, Anaerobic, and VO2 Max. Based on the user chosen activity mode, the motor will increase or decrease speed to stay within the desired fitness mode. Using Bluetooth to connect a mobile application our team designed with the Arduino module, a different activity mode can be set corresponding to a certain heart rate range.
+Our project involves having a heart rate monitor controlled by a basic servo motor to determine a fitness activity mode. The basic servo motor is used to prototype the treadmill motor. The five defined activity modes are Moderate Activity, Weight Control, Aerobic, Anaerobic, and VO2 Max. Based on the user chosen activity mode, the motor will increase or decrease speed to stay within the desired fitness mode. Using Bluetooth to connect a mobile application our team designed with the Arduino module, a different activity mode can be set corresponding to a certain heart rate range.
 
 ###### Main 
 
