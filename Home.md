@@ -8,7 +8,7 @@ Morgan Harmon and Ruoyu Xu
 2019
 <\p>
 
-##### Aims
+#### Aims
 
 Our aims for this project were to:
  - Create a wearable device that tracks heart rate.
