@@ -7,21 +7,24 @@ Morgan Harmon and Ruoyu Xu
 2019
 
 ###### Aims
-<p>
+
 Our aims for this project were to:
  - Create a wearable device that tracks heart rate.
  - Use an acquired heart rate to change the motor of a treadmill to stay in one of five defined fitness levels. 
  - Determine if a heart attack is occurring and contact authorities to help.
-<\p>
 
 ###### Abstract
-
+<p>
 Our project involves having a heart rate monitor controlled by a basic servo motor to determine a fitness activity mode. The basic servo motor is used to prototype the treadmill motor. The five defined activity modes are Moderate Activity, Weight Control, Aerobic, Anaerobic, and VO2 Max. Based on the user chosen activity mode, the motor will increase or decrease speed to stay within the desired fitness mode. Using Bluetooth to connect a mobile application our team designed with the Arduino module, a different activity mode can be set corresponding to a certain heart rate range.
+<\p>
 
 ###### Main 
-
+<p>
 The current trends of wearable devices and connected devices lead our team to consider the possible interaction between a fitness tracking watch with a treadmill. As of 2019, there are no readily available commercial products that merge the functionality of smart wearable and a treadmill. Some wearable devices such as the Fitbit allow for body weight exercises without the use of any additional equipment. The ability to control a treadmill based on heart rate would allow a user to run without worrying about changing the speed of the treadmill to their personal fitness abilities. The uses of this project then could then help people in their fitness goals.
+<\p>
+<p>
     The origin of the idea for a wearable device that controls treadmill speed came through a personal desire for the device. When relating the problems in the gym space to a project of interest, one team member found problems she had noticed within the space that related. Thus, we began to develop our project. 
+<\p>
 <p>
 There were several problems our team had to work through. The main challenges our team faced were interfacing an Android phone with the Arduino through the HC-05 Bluetooth module and acquiring an accurate heart rate reading. Since the Bluetooth module was unfamiliar to our team, we spent a few hours determine how to link the communication rates between the Bluetooth module and Arduino and determining the protocols for beginning a Bluetooth connection. Secondly, our team ordered parts in advance to cut the costs of the overall project. This meant acquiring parts from places such as Banggood and Alibaba. We had success using the acquired Bluetooth module. However, the output from the heart rate sensor would give sporadic results. Our team tried several troubleshooting techniques. We first read out the raw waveform data to the serial monitor. This showed viable results, but the conversion to beats per minute resulted in zero beats per minute. We then decided to look at open source code provided online. This still leads to sporadic heart rate results. Our team concluded a secondary heart rate monitor was needed. Once the new heart rate sensor was acquired, accurate readings were printed to the serial monitor.
 </p>
