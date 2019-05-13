@@ -17,6 +17,8 @@
 Morgan Harmon and Ruoyu Xu
 2019
 
+A link to the Demo of our project [Pulse Treadmill Demo](https://www.youtube.com/watch?v=tTuk3QYEqwM).
+
 
 
 
