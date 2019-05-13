@@ -10,7 +10,7 @@
 
 
 
-Pulse Sensor Application to Sense Heart Rate, Heart Attack, and Change Treadmill Pace to Meet a Selected Activity Mode
+# Pulse Sensor Application to Sense Heart Rate, Heart Attack, and Change Treadmill Pace to Meet a Selected Activity Mode
 
 
 
@@ -34,18 +34,18 @@ Morgan Harmon and Ruoyu Xu
 
 
 
-Aims
+###### Aims
 
 Our aims for this project were to:
  - Create a wearable device that tracks heart rate.
  - Use an acquired heart rate to change the motor of a treadmill to stay in one of five defined fitness levels. 
  - Determine if a heart attack is occurring and contact authorities to help.
 
-Abstract
+###### Abstract
 
     Our project involves having a heart rate monitor controlled by a basic servo motor to determine a fitness activity mode. The basic servo motor is used to prototype the treadmill motor. The five defined activity modes are Moderate Activity, Weight Control, Aerobic, Anaerobic, and VO2 Max. Based on the user chosen activity mode, the motor will increase or decrease speed to stay within the desired fitness mode. Using Bluetooth to connect a mobile application our team designed with the Arduino module, a different activity mode can be set corresponding to a certain heart rate range.
 
-Main 
+###### Main 
 
     The current trends of wearable devices and connected devices lead our team to consider the possible interaction between a fitness tracking watch with a treadmill. As of 2019, there are no readily available commercial products that merge the functionality of smart wearable and a treadmill. Some wearable devices such as the Fitbit allow for body weight exercises without the use of any additional equipment. The ability to control a treadmill based on heart rate would allow a user to run without worrying about changing the speed of the treadmill to their personal fitness abilities. The uses of this project then could then help people in their fitness goals.
     The origin of the idea for a wearable device that controls treadmill speed came through a personal desire for the device. When relating the problems in the gym space to a project of interest, one team member found problems she had noticed within the space that related. Thus, we began to develop our project. 
@@ -65,6 +65,6 @@ LEDs
 During the project, there are some problems we solved. For instance, we have replaced a heart rate sensor. The initial one is cheap, which is around 2 dollars, and we noticed the heart rate can only we detected by tapping the sensor. This result could not make us satisfied cause it is impossible to get the correct heart rate with tapping. Thus we replaced the sensor to a better one which is around 25 dollars and it works very well that when a user’s finger touches the sensor, it will keep reading the pulse signal.
     By our test, the heart rate sensor can accurately display the user’s current heart rate and the motor is able to do reflection with different heart rate. Since the device we designed is assumed to be set on a treadmill and it only works when the user stands on it. The work distance of the Bluetooth module did not be tested but it performs well in a short distance.
 
-Conclusion
+###### Conclusion
 
     In conclusion, our team developed an adequate prototype to promote further exploration into this topic. The idea proved viable to create and could help people with ease of use of a treadmill during exercise. Although our team began development on sensing a heart attack, we could not finish and incorporate the feature into the project. In the future, our team hopes to use the heart rate data collected by the pulse sensor, to sense if a user is having a heart attack during exercise and call authorities. The mobile application can call 911 for help when a heart attack occurs.
