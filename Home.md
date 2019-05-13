@@ -17,7 +17,7 @@
 Morgan Harmon and Ruoyu Xu
 2019
 
-Watch a demo of our project [![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/watch?v=tTuk3QYEqwM).
+Watch a demo of our project [![Watch the video](https://i.ytimg.com/vi/Z0X2FyRl-9s/maxresdefault.jpg)](https://www.youtube.com/watch?v=tTuk3QYEqwM).
 
 
 
